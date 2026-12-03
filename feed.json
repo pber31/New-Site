@@ -10,6 +10,22 @@
     },
     "items": [
         {
+            "id": "https://pber31.github.io/New-Site/we-a-bordeaux/",
+            "url": "https://pber31.github.io/New-Site/we-a-bordeaux/",
+            "title": "WE à Bordeaux",
+            "summary": "Un super week-end chez notre cousin bordelais. Vive Saint Médard en Jalles, Saint Emilion, et bien sur Arcachon ! Saint Emilion Arcachon et sa tour",
+            "content_html": "<p>Un super week-end chez notre cousin bordelais.</p>\n<p>Vive Saint Médard en Jalles, Saint Emilion, et bien sur Arcachon !</p>\n<p> </p>\n<p> </p>\n<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"4\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7156.jpeg\" data-size=\"5712x4284\"><img loading=\"lazy\" src=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7156-thumbnail.jpeg\" alt=\"\" width=\"720\" height=\"540\"></a>\n<figcaption>Saint Emilion</figcaption>\n</figure>\n<figure class=\"gallery__item\"><a href=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_1262.jpeg\" data-size=\"4032x3024\"><img loading=\"lazy\" src=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_1262-thumbnail.jpeg\" alt=\"\" width=\"720\" height=\"540\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7159.jpeg\" data-size=\"5712x4284\"><img loading=\"lazy\" src=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7159-thumbnail.jpeg\" alt=\"\" width=\"720\" height=\"540\"></a>\n<figcaption>Arcachon et sa tour</figcaption>\n</figure>\n<figure class=\"gallery__item\"><a href=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7169.jpeg\" data-size=\"4032x3024\"><img loading=\"lazy\" src=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7169-thumbnail.jpeg\" alt=\"\" width=\"720\" height=\"540\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7157.jpeg\" data-size=\"5712x4284\"><img loading=\"lazy\" src=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7157-thumbnail.jpeg\" alt=\"\" width=\"720\" height=\"540\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7160.jpeg\" data-size=\"5712x4284\"><img loading=\"lazy\" src=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7160-thumbnail.jpeg\" alt=\"\" width=\"720\" height=\"540\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7161.jpeg\" data-size=\"5712x4284\"><img loading=\"lazy\" src=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7161-thumbnail.jpeg\" alt=\"\" width=\"720\" height=\"540\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7162.jpeg\" data-size=\"5712x4284\"><img loading=\"lazy\" src=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7162-thumbnail.jpeg\" alt=\"\" width=\"720\" height=\"540\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7165.jpeg\" data-size=\"5712x4284\"><img loading=\"lazy\" src=\"https://pber31.github.io/New-Site/media/posts/15/gallery/IMG_7165-thumbnail.jpeg\" alt=\"\" width=\"720\" height=\"540\"></a></figure>\n</div></div>",
+            "image": "https://pber31.github.io/New-Site/media/posts/15/IMG_1257.jpeg",
+            "author": {
+                "name": "Philippe"
+            },
+            "tags": [
+                   "Post"
+            ],
+            "date_published": "2026-12-03T18:15:50+01:00",
+            "date_modified": "2026-12-03T18:19:03+01:00"
+        },
+        {
             "id": "https://pber31.github.io/New-Site/le-blog-de-super-tomate/",
             "url": "https://pber31.github.io/New-Site/le-blog-de-super-tomate/",
             "title": "Le blog de Super Tomate",
